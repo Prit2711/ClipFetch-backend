@@ -1,0 +1,13 @@
+{
+  "name": "video-image-downloader-backend",
+  "version": "2.0.0",
+  "description": "Modular Node.js + Express backend for multi-platform video, audio, post, and image downloading",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ffmpeg-static": "^5.3.0"
+  }
+}
